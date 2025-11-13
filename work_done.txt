@@ -1,0 +1,9 @@
+work log 
+Date : 13 Nov 2025
+installed python idc
+practiced basic  pandas commands 
+learned how to select and filtered data
+
+created a github account
+made a respository 
+added a collaborator
